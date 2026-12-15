@@ -1,6 +1,6 @@
 # aiops-sentinel
 
-## An AI-powered IT operations monitoring and incident management platform.
+### An AI-powered IT operations monitoring and incident management platform.
 
 # Project Overview
 
