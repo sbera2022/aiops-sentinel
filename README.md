@@ -1,10 +1,10 @@
-# aiops-sentinel
+# AIOps Sentinel
 
-### An AI-powered IT operations monitoring and incident management platform.
+An AI-powered IT operations monitoring and incident management platform.
 
 # Project Overview
 
-## AIOps Sentinel is designed to monitor application logs, detect anomalies, identify system incidents, and provide AI-assisted troubleshooting recommendations.
+AIOps Sentinel is designed to monitor application logs, detect anomalies, identify system incidents, and provide AI-assisted troubleshooting recommendations.
 
 # Planned Features
 
@@ -24,15 +24,15 @@
 
 # Technology Stack 
 
-## Python, Flask, React, PostgreSQL, Scikit-learn, Docker, Kubernetes, Pytest, and GitHub Actions.
+Python, Flask, React, PostgreSQL, Scikit-learn, Docker, Kubernetes, Pytest, and GitHub Actions.
 
 # Getting Started
 
-## Clone the repository, create a Python virtual environment, and install the dependencies from requirements.txt.
+Clone the repository, create a Python virtual environment, and install the dependencies from requirements.txt.
 
-## Run the application using:
+Run the application using:
 
-## python -m backend.main
+python -m backend.main
 
 # Development Progress
 
@@ -54,4 +54,4 @@
 
 # License
 
-## MIT License
+MIT License
