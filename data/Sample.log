@@ -8,3 +8,10 @@
 2026-12-15 09:07:00 INFO Service restarted
 2026-12-15 09:08:00 INFO Database connected
 2026-12-15 09:09:00 WARNING High memory usage
+
+This is an invalid log
+2026-12-15 09:10:00
+2026-12-15 09:11:00 UNKNOWN Invalid severity
+2026-12-15 09:12:00 ERROR Invalid timestamp
+2026-12-15 09:13:00 ERROR
+2026-12-15 09:14:00 INFO Recovery Completed
